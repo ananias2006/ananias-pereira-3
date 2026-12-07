@@ -3,15 +3,16 @@
 @theme {
   --font-display: "Fraunces", Georgia, ui-serif, serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-purple-royal: #4e1a74;
-  --color-purple-deep: #361054;
-  --color-purple-vivid: #6b259e;
-  --color-marigold: #f6b61d;
-  --color-marigold-hover: #e0a10c;
-  --color-cream: #faf5ee;
-  --color-cream-soft: #f2e9dc;
-  --color-ink: #2b0e42;
-  --color-ink-muted: #5d456e;
+  --color-chocolate-rich: #4a2311;
+  --color-espresso-deep: #33170a;
+  --color-caramel-amber: #b85f22;
+  --color-honey-gold: #e6a95c;
+  --color-bandana-teal: #0d7a65;
+  --color-bandana-teal-hover: #095e4e;
+  --color-cream: #faf1e2;
+  --color-cream-soft: #f3dfc1;
+  --color-ink: #33170a;
+  --color-ink-muted: #6b4a35;
 }
 
 @layer base {

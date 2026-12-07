@@ -24,7 +24,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen w-full overflow-x-clip bg-[#FAF5EE] text-[#2B0E42]">
+      <div className="min-h-screen w-full overflow-x-clip bg-[#FAF1E2] text-[#33170A]">
         {/* Discreet scroll-activated navigation bar (never covers initial hero fold) */}
         <Navbar onOpenWhatsApp={handleOpenWhatsApp} />
 
@@ -35,7 +35,7 @@ export default function App() {
           {/* Trust & Care Highlights Strip */}
           <TrustStrip />
 
-          {/* 2. Conheça a Aldeia Pet */}
+          {/* 2. Hospedagem para Cães Tia Mary */}
           <AboutSection onOpenWhatsApp={handleOpenWhatsApp} />
 
           {/* 3. Nossos Serviços */}
@@ -44,7 +44,7 @@ export default function App() {
           {/* 4. Nosso Espaço */}
           <SpacesSection onOpenWhatsApp={handleOpenWhatsApp} />
 
-          {/* 5. Por que escolher a Aldeia Pet? */}
+          {/* 5. Por que escolher o Hotel da Tia Mary? */}
           <WhyChooseSection />
 
           {/* 6. Momentos Especiais */}

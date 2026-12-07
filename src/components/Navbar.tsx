@@ -42,23 +42,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
       }`}
       aria-hidden={!visible}
     >
-      <div className="bg-[#4E1A74]/95 backdrop-blur-md border-b border-white/15 shadow-lg">
+      <div className="bg-[#4A2311]/95 backdrop-blur-md border-b border-[#E6A95C]/20 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-8">
           {/* Zone 1: Single-line Brand Wordmark */}
           <a
             href="#inicio"
-            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6B61D] rounded-lg py-1"
+            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6A95C] rounded-lg py-1"
             tabIndex={visible ? 0 : -1}
           >
             <AldeiaLogoEmblem size={40} />
-            <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-[#F6B61D] whitespace-nowrap shrink-0">
-              AMOY
+            <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-[#FAF1E2] whitespace-nowrap shrink-0">
+              Hotel da Tia Mary
             </span>
           </a>
 
           {/* Zone 2: 5 concise single-line navigation links */}
           <nav
-            className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#FAF5EE]/90"
+            className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#FAF1E2]/90"
             aria-label="Navegação principal"
           >
             {NAV_LINKS.map((link) => (
@@ -66,7 +66,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
                 key={link.href}
                 href={link.href}
                 tabIndex={visible ? 0 : -1}
-                className="relative py-1 whitespace-nowrap shrink-0 hover:text-[#F6B61D] transition-colors duration-150 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-[#F6B61D] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6B61D] rounded"
+                className="relative py-1 whitespace-nowrap shrink-0 hover:text-[#E6A95C] transition-colors duration-150 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-[#E6A95C] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6A95C] rounded"
               >
                 {link.label}
               </a>
@@ -79,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
               type="button"
               onClick={() => onOpenWhatsApp()}
               tabIndex={visible ? 0 : -1}
-              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-[#2B0E42] bg-[#F6B61D] hover:bg-[#E0A10C] rounded-full shadow-sm transition-all duration-150 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF5EE]"
+              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-white bg-[#0D7A65] hover:bg-[#095E4E] rounded-full shadow-sm transition-all duration-150 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6A95C]"
             >
               Fale Conosco
             </button>
@@ -90,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
               tabIndex={visible ? 0 : -1}
               aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
               aria-expanded={mobileOpen}
-              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#FAF5EE] hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6B61D]"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#FAF1E2] hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6A95C]"
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -99,14 +99,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
 
         {/* Mobile Dropdown Navigation */}
         {mobileOpen && visible && (
-          <div className="lg:hidden bg-[#361054] border-t border-white/10 px-4 py-4">
+          <div className="lg:hidden bg-[#33170A] border-t border-white/10 px-4 py-4">
             <nav className="flex flex-col gap-1" aria-label="Menu móvel">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 text-base font-medium text-[#FAF5EE]/90 hover:text-[#F6B61D] hover:bg-white/5 rounded-xl transition-colors"
+                  className="px-4 py-3 text-base font-medium text-[#FAF1E2]/90 hover:text-[#E6A95C] hover:bg-white/5 rounded-xl transition-colors"
                 >
                   {link.label}
                 </a>
@@ -117,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
                   setMobileOpen(false);
                   onOpenWhatsApp();
                 }}
-                className="mt-2 w-full py-3.5 px-5 text-base font-bold text-[#2B0E42] bg-[#F6B61D] hover:bg-[#E0A10C] rounded-full transition-colors cursor-pointer"
+                className="mt-2 w-full py-3.5 px-5 text-base font-bold text-white bg-[#0D7A65] hover:bg-[#095E4E] rounded-full transition-colors cursor-pointer"
               >
                 Falar pelo WhatsApp
               </button>

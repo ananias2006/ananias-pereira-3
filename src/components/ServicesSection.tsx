@@ -15,7 +15,6 @@ interface ServiceItem {
   title: string;
   subtitle: string;
   description: string;
-  mediaType: 'image' | 'video';
   mediaSrc: string;
   mediaAlt: string;
   accentColor: string;
@@ -24,55 +23,51 @@ interface ServiceItem {
 
 const SERVICES: ServiceItem[] = [
   {
-    id: 'creche',
+    id: 'hospedagem',
     number: '01',
-    title: 'Creche & Day Care',
-    subtitle: 'Energia positiva todos os dias',
+    title: 'Hospedagem Familiar',
+    subtitle: 'Conforto como em casa',
     description:
-      'Um espaço seguro e divertido para seu pet gastar energia, socializar e fazer novos amigos com supervisão constante.',
-    mediaType: 'image',
-    mediaSrc: MEDIA_ASSETS.serviceDaycareSocial,
-    mediaAlt: 'Cães brincando ao ar livre na Creche da Amoy',
-    accentColor: '#F6B61D',
+      'Seu cãozinho descansa dentro de casa, em caminhas confortáveis e com acompanhamento carinhoso de perto durante toda a estadia.',
+    mediaSrc: MEDIA_ASSETS.serviceHospedagemSuite,
+    mediaAlt: 'Cão dormindo tranquilo em caminha aconchegante no Hotel da Tia Mary',
+    accentColor: '#E6A95C',
     organicRadius: 'rounded-[3rem_1.5rem_3.5rem_1.75rem]',
   },
   {
-    id: 'hotel',
+    id: 'recreacao',
     number: '02',
-    title: 'Hotel & Hospedagem',
-    subtitle: 'Descanso tranquilo e acolhedor',
+    title: 'Recreação & Diária',
+    subtitle: 'Lazer e diversão com segurança',
     description:
-      'Hospedagem confortável com todo o cuidado, carinho e rotina que seu pet já conhece para noites tranquilas.',
-    mediaType: 'image',
-    mediaSrc: MEDIA_ASSETS.serviceHospedagemSuite,
-    mediaAlt: 'Suíte aconchegante do Hotel na Amoy Creche e Hotel',
-    accentColor: '#FACC15',
+      'Brincadeiras ao ar livre em quintal seguro e cercado, socialização tranquila e atividades para gastar energia com alegria.',
+    mediaSrc: MEDIA_ASSETS.tiaMaryRecreacaoJardim,
+    mediaAlt: 'Cães brincando felizes no quintal ensolarado do Hotel da Tia Mary',
+    accentColor: '#34D399',
     organicRadius: 'rounded-[1.75rem_3.5rem_1.5rem_3rem]',
   },
   {
-    id: 'banho-tosa',
+    id: 'banho',
     number: '03',
-    title: 'Banho e Tosa',
-    subtitle: 'Higiene completa e bem-estar',
+    title: 'Banho e Cuidado',
+    subtitle: 'Higiene suave e carinho',
     description:
-      'Higiene completa com profissionais qualificados, produtos suaves e muito amor para deixar seu amigo renovado.',
-    mediaType: 'image',
-    mediaSrc: MEDIA_ASSETS.serviceBanhoTosa,
-    mediaAlt: 'Banho e cuidados de higiene na Amoy Creche e Hotel',
-    accentColor: '#F6B61D',
+      'Cuidados de higiene e banho com todo carinho e paciência, deixando seu melhor amigo cheiroso e relaxado para voltar para casa.',
+    mediaSrc: MEDIA_ASSETS.tiaMaryBanhoCuidado,
+    mediaAlt: 'Cãozinho enrolado em toalha macia após banho carinhoso',
+    accentColor: '#E6A95C',
     organicRadius: 'rounded-[2.75rem_1.5rem_3rem_2.25rem]',
   },
   {
-    id: 'adestramento',
+    id: 'rotina',
     number: '04',
-    title: 'Adestramento & Atividades',
-    subtitle: 'Estímulo positivo e equilíbrio',
+    title: 'Rotina & Acompanhamento',
+    subtitle: 'Atenção individualizada',
     description:
-      'Atividades educativas e recreação orientada para estimular o desenvolvimento e o comportamento feliz.',
-    mediaType: 'image',
-    mediaSrc: MEDIA_ASSETS.serviceAdestramento,
-    mediaAlt: 'Sessão de adestramento positivo no jardim da Amoy',
-    accentColor: '#FACC15',
+      'Respeitamos os horários de alimentação, medicações e descanso de cada hóspede, enviando fotos e notícias todos os dias.',
+    mediaSrc: MEDIA_ASSETS.tiaMaryDescansoSuite,
+    mediaAlt: 'Cães descansando confortavelmente em caminhas no Hotel da Tia Mary',
+    accentColor: '#34D399',
     organicRadius: 'rounded-[1.75rem_3.25rem_1.75rem_3rem]',
   },
 ];
@@ -81,15 +76,15 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
   return (
     <section
       id="servicos"
-      className="relative bg-[#4E1A74] text-[#FAF5EE] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden"
+      className="relative bg-[#4A2311] text-[#FAF1E2] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden"
     >
       {/* Subtle organic radial glow accents */}
       <div
-        className="absolute top-32 -left-32 w-96 h-96 rounded-full bg-[#F6B61D]/15 blur-3xl pointer-events-none"
+        className="absolute top-32 -left-32 w-96 h-96 rounded-full bg-[#E6A95C]/12 blur-3xl pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute bottom-40 -right-32 w-96 h-96 rounded-full bg-[#6B259E]/35 blur-3xl pointer-events-none"
+        className="absolute bottom-40 -right-32 w-96 h-96 rounded-full bg-[#0D7A65]/18 blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
@@ -102,15 +97,15 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-2xl mx-auto mb-16 sm:mb-24 space-y-4"
         >
-          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#F6B61D]">
+          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#E6A95C]">
             <span>Nossos Serviços</span>
-            <Heart className="w-4 h-4 fill-[#F6B61D]/30 text-[#F6B61D]" />
+            <Heart className="w-4 h-4 fill-[#E6A95C]/30 text-[#E6A95C]" />
           </div>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#FAF5EE]">
-            Tudo o que <span className="text-[#F6B61D]">seu pet</span> precisa em um só lugar
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#FAF1E2]">
+            Hospedagem com <span className="text-[#E6A95C]">amor, cuidado e carinho</span>
           </h2>
-          <p className="text-base sm:text-lg text-[#FAF5EE]/85 leading-relaxed">
-            Experiências pensadas com respeito ao ritmo, à alegria e ao conforto de cada hóspede.
+          <p className="text-base sm:text-lg text-[#FAF1E2]/85 leading-relaxed">
+            Cada detalhe pensado para que seu cãozinho se sinta amado, seguro e feliz todos os dias.
           </p>
         </motion.div>
 
@@ -135,29 +130,16 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                   }`}
                 >
                   <div
-                    className={`relative overflow-hidden ${service.organicRadius} shadow-2xl bg-[#361054] group aspect-[16/11] sm:aspect-[4/3] ring-1 ring-white/10`}
+                    className={`relative overflow-hidden ${service.organicRadius} shadow-2xl bg-[#33170A] group aspect-[16/11] sm:aspect-[4/3] ring-1 ring-[#E6A95C]/15`}
                   >
-                    {service.mediaType === 'video' ? (
-                      <video
-                        src={service.mediaSrc}
-                        autoPlay
-                        loop
-                        muted
-                        playsInline
-                        preload="metadata"
-                        aria-label={service.mediaAlt}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                      />
-                    ) : (
-                      <SmartMedia
-                        src={service.mediaSrc}
-                        alt={service.mediaAlt}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                        containerClassName="w-full h-full"
-                      />
-                    )}
+                    <SmartMedia
+                      src={service.mediaSrc}
+                      alt={service.mediaAlt}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      containerClassName="w-full h-full"
+                    />
                     <div
-                      className="absolute inset-0 bg-gradient-to-t from-[#361054]/50 via-transparent to-transparent pointer-events-none"
+                      className="absolute inset-0 bg-gradient-to-t from-[#33170A]/45 via-transparent to-transparent pointer-events-none"
                       aria-hidden="true"
                     />
                   </div>
@@ -169,7 +151,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     isReversed ? 'lg:order-1 lg:pr-4' : 'lg:order-2 lg:pl-4'
                   }`}
                 >
-                  <div className="flex items-center gap-3 text-sm font-semibold tracking-wide text-[#FAF5EE]/80">
+                  <div className="flex items-center gap-3 text-sm font-semibold tracking-wide text-[#FAF1E2]/80">
                     <span
                       className="font-display text-lg font-bold tabular-nums"
                       style={{ color: service.accentColor }}
@@ -180,11 +162,11 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     <span>{service.subtitle}</span>
                   </div>
 
-                  <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-[2.125rem] leading-tight text-[#FAF5EE]">
+                  <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-[2.125rem] leading-tight text-[#FAF1E2]">
                     {service.title}
                   </h3>
 
-                  <p className="text-base sm:text-lg text-[#FAF5EE]/85 leading-relaxed max-w-[44ch]">
+                  <p className="text-base sm:text-lg text-[#FAF1E2]/85 leading-relaxed max-w-[44ch]">
                     {service.description}
                   </p>
 
@@ -192,10 +174,10 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     <button
                       type="button"
                       onClick={() => onOpenWhatsApp(service.title)}
-                      className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-semibold text-[#F6B61D] hover:text-white transition-colors duration-150 cursor-pointer py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6B61D] rounded-lg"
+                      className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-semibold text-[#E6A95C] hover:text-white transition-colors duration-150 cursor-pointer py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E6A95C] rounded-lg"
                     >
-                      <span>Saiba mais sobre {service.title}</span>
-                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/15 group-hover:bg-[#F6B61D] group-hover:text-[#2B0E42] text-white transition-colors duration-150">
+                      <span>Consultar sobre {service.title}</span>
+                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/15 group-hover:bg-[#0D7A65] text-white transition-colors duration-150">
                         <ArrowUpRight className="w-4 h-4 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
                     </button>
@@ -209,7 +191,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
 
       {/* Organic Wave into Nosso Espaço */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#FAF5EE" />
+        <WaveDivider fill="#FAF1E2" accentLayer accentColor="#E6A95C" />
       </div>
     </section>
   );
