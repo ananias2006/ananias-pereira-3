@@ -24,7 +24,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen w-full overflow-x-clip bg-[#FAF1E2] text-[#33170A]">
+      <div className="min-h-screen w-full overflow-x-clip bg-[#EFE1C4] text-[#0E291A]">
         {/* Discreet scroll-activated navigation bar (never covers initial hero fold) */}
         <Navbar onOpenWhatsApp={handleOpenWhatsApp} />
 
@@ -35,16 +35,16 @@ export default function App() {
           {/* Trust & Care Highlights Strip */}
           <TrustStrip />
 
-          {/* 2. Hospedagem para Cães Tia Mary */}
+          {/* 2. Dra. Franciele G. Naumann da Silva */}
           <AboutSection onOpenWhatsApp={handleOpenWhatsApp} />
 
           {/* 3. Nossos Serviços */}
           <ServicesSection onOpenWhatsApp={handleOpenWhatsApp} />
 
-          {/* 4. Nosso Espaço */}
+          {/* 4. Atendimento Domiciliar */}
           <SpacesSection onOpenWhatsApp={handleOpenWhatsApp} />
 
-          {/* 5. Por que escolher o Hotel da Tia Mary? */}
+          {/* 5. Por que escolher atendimento domiciliar? */}
           <WhyChooseSection />
 
           {/* 6. Momentos Especiais */}

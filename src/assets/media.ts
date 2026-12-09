@@ -1,9 +1,8 @@
-import serviceDaycareSocialImg from './images/service_daycare_social_1796394765166.jpg';
-import serviceHospedagemSuiteImg from './images/service_hospedagem_suite_1796394764620.jpg';
-import tiaMaryBanhoCuidadoImg from './images/tia_mary_banho_cuidado_1796677901650.jpg';
-import tiaMaryRecreacaoJardimImg from './images/tia_mary_recreacao_jardim_1796677901865.jpg';
-import tiaMaryDescansoSuiteImg from './images/tia_mary_descanso_suite_1796677903420.jpg';
-import tiaMaryContatoCaesImg from './images/tia_mary_contato_caes_1796677903205.jpg';
+import contactHappyDogImg from './images/contact_happy_dog_1796394767481.jpg';
+import vetConsultaDomiciliarImg from './images/vet_consulta_domiciliar_1796843506887.jpg';
+import vetVacinasPrevencaoImg from './images/vet_vacinas_prevencao_1796843507687.jpg';
+import vetMicrochipagemCuidadoImg from './images/vet_microchipagem_cuidado_1796843507595.jpg';
+import vetCirurgiaRecuperacaoImg from './images/vet_cirurgia_recuperacao_1796843508265.jpg';
 
 const publicAsset = (relativePath: string): string => {
   const base = import.meta.env.BASE_URL || '/';
@@ -12,14 +11,13 @@ const publicAsset = (relativePath: string): string => {
 };
 
 export const MEDIA_ASSETS = {
-  heroVideo: publicAsset('assets/aistudio/Filmar_cachorros_sem_dar_zoom_1caf7c41_23ac2cb6.mp4'),
-  aboutTiaMary: publicAsset(
-    'assets/aistudio/SaveClip.App_751111416_17974846185097896_3214689989248506070_n_85726c53.jpg'
+  heroVideo: publicAsset('assets/aistudio/Colocar_imagem_na_hero_page_6477f272_40961b1b.mp4'),
+  aboutVetVideo: publicAsset(
+    'assets/aistudio/SaveClip.App_AQMthyyzydYWQP2ATs6xvFo0z-XZQPsWCzo7ytTWP_mVHU_DXZFBUD8FzGXV7CTYt3Qe5S0-MtPk9R-IFHIOsmkw4bxIaUeCjvUkAjk_2f35206e.mp4'
   ),
-  serviceHospedagemSuite: serviceHospedagemSuiteImg,
-  serviceDaycareSocial: serviceDaycareSocialImg,
-  tiaMaryBanhoCuidado: tiaMaryBanhoCuidadoImg,
-  tiaMaryRecreacaoJardim: tiaMaryRecreacaoJardimImg,
-  tiaMaryDescansoSuite: tiaMaryDescansoSuiteImg,
-  tiaMaryContatoCaes: tiaMaryContatoCaesImg,
+  vetConsultaDomiciliar: vetConsultaDomiciliarImg,
+  vetVacinasPrevencao: vetVacinasPrevencaoImg,
+  vetMicrochipagemCuidado: vetMicrochipagemCuidadoImg,
+  vetCirurgiaRecuperacao: vetCirurgiaRecuperacaoImg,
+  contactPetsHome: contactHappyDogImg,
 };

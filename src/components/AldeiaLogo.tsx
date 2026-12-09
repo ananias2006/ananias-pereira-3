@@ -14,30 +14,39 @@ export const AldeiaLogoEmblem: React.FC<AldeiaLogoProps> = ({ size = 44, classNa
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={`shrink-0 ${className}`}
-      aria-label="Logo Hotel da Tia Mary"
+      aria-label="Logo Chama a Vet PG"
     >
       <circle
         cx="50"
         cy="50"
         r="46"
-        fill="#4A2311"
-        stroke="#E6A95C"
+        fill="#0E2D1D"
+        stroke="#E2B263"
         strokeWidth="3.5"
       />
-      {/* Cozy home roof silhouette */}
+      {/* Shield & medical home cross emblem inspired by reference crest */}
       <path
-        d="M23 48L50 25L77 48"
-        stroke="#FAF1E2"
-        strokeWidth="4.5"
+        d="M28 38C28 31 38 25 50 25C62 25 72 31 72 38V53C72 67 60 76 50 80C40 76 28 67 28 53V38Z"
+        fill="#134229"
+        stroke="#FAF5EB"
+        strokeWidth="2.8"
+        strokeLinejoin="round"
+      />
+      {/* Veterinary cross */}
+      <path
+        d="M50 37V61M38 49H62"
+        stroke="#E2B263"
+        strokeWidth="6.5"
+        strokeLinecap="round"
+      />
+      {/* Subtle home roof accent */}
+      <path
+        d="M37 35L50 25L63 35"
+        stroke="#E2B263"
+        strokeWidth="2.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      {/* Warm golden paw print inside the cozy home */}
-      <ellipse cx="50" cy="66" rx="13" ry="10.5" fill="#E6A95C" />
-      <ellipse cx="36" cy="52" rx="4.5" ry="6" transform="rotate(-22 36 52)" fill="#E6A95C" />
-      <ellipse cx="45.5" cy="45.5" rx="4.5" ry="6.2" transform="rotate(-7 45.5 45.5)" fill="#E6A95C" />
-      <ellipse cx="55.5" cy="45.5" rx="4.5" ry="6.2" transform="rotate(7 55.5 45.5)" fill="#E6A95C" />
-      <ellipse cx="64.5" cy="52" rx="4.5" ry="6" transform="rotate(22 64.5 52)" fill="#E6A95C" />
     </svg>
   );
 };
